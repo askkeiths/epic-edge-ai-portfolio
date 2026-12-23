@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Epic Edge AI">
+  <rect width="64" height="64" rx="14" fill="#1e5c4d"/>
+  <path d="M16 44V20h10.4c6.4 0 10.2 3.4 10.2 8.6 0 5.3-3.8 8.7-10.2 8.7H24.2V44H16zm8.2-13.2h1.8c2.4 0 3.8-1.2 3.8-3.2s-1.4-3.2-3.8-3.2h-1.8v6.4z" fill="#f4efe6"/>
+  <path d="M40 20h8v24h-8z" fill="#e8b089"/>
+</svg>
