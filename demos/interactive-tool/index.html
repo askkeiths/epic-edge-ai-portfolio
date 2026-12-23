@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Content Repurposing &amp; Time-Saved Workflow Calculator — Demo Tool</title>
+  <meta name="description" content="Demonstration calculator for estimating weekly content hours and a simple repurposing workflow. Sample tool only.">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="demo-bar">
+    <div class="wrap demo-bar-inner">
+      <a href="../../index.html">← Back to Portfolio</a>
+      <span>Demo tool · Sample estimates, not a promise of results</span>
+    </div>
+  </div>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap">
+        <p class="kicker">Interactive demonstration</p>
+        <h1>Content Repurposing &amp; Time-Saved Workflow Calculator</h1>
+        <p class="lede">Move the sliders to match a sample weekly workload. The tool estimates current hours, hours with a simpler reuse plan, and a copyable workflow. These numbers are illustrations for this demo, not measured client results.</p>
+      </div>
+    </section>
+
+    <section class="wrap tool-layout">
+      <form class="panel" id="calc-form">
+        <h2>Your sample week</h2>
+
+        <div class="control">
+          <div class="control-top">
+            <label for="pieces">Weekly pieces created</label>
+            <output id="pieces-out" for="pieces">4</output>
+          </div>
+          <input id="pieces" name="pieces" type="range" min="1" max="12" step="1" value="4">
+          <p class="hint">Articles, videos, emails, or other core pieces you start from scratch.</p>
+        </div>
+
+        <div class="control">
+          <div class="control-top">
+            <label for="hours">Hours spent per piece</label>
+            <output id="hours-out" for="hours">2.5</output>
+          </div>
+          <input id="hours" name="hours" type="range" min="0.5" max="8" step="0.5" value="2.5">
+          <p class="hint">Include drafting and a first edit, not posting time.</p>
+        </div>
+
+        <div class="control">
+          <div class="control-top">
+            <label for="channels">Channels posted to</label>
+            <output id="channels-out" for="channels">3</output>
+          </div>
+          <input id="channels" name="channels" type="range" min="1" max="6" step="1" value="3">
+          <p class="hint">Blog, email, LinkedIn, YouTube, or other places the same idea might go.</p>
+        </div>
+
+        <div class="control">
+          <div class="control-top">
+            <label for="rate">Hourly value</label>
+            <output id="rate-out" for="rate">$40</output>
+          </div>
+          <input id="rate" name="rate" type="range" min="15" max="150" step="5" value="40">
+          <p class="hint">Used only to translate hours into a sample dollar figure. This is not income advice.</p>
+        </div>
+      </form>
+
+      <div class="panel" aria-live="polite">
+        <h2>Live estimate</h2>
+        <div class="metrics">
+          <div class="metric">
+            <span>Hours saved / week</span>
+            <strong id="saved-weekly">0.0 hrs</strong>
+          </div>
+          <div class="metric">
+            <span>Hours saved / month</span>
+            <strong id="saved-monthly">0.0 hrs</strong>
+          </div>
+          <div class="metric">
+            <span>Output multiplier</span>
+            <strong id="multiplier">1.0x</strong>
+          </div>
+          <div class="metric">
+            <span>Sample monthly value</span>
+            <strong id="value-monthly">$0</strong>
+          </div>
+        </div>
+
+        <p>Current weekly hours: <strong id="current-hours">0.0</strong>. With the sample workflow: <strong id="workflow-hours">0.0</strong>. Published versions from the same core work: <strong id="published-count">0</strong>.</p>
+
+        <div class="plan">
+          <h3>Recommended simple workflow</h3>
+          <ol id="plan-list"></ol>
+        </div>
+
+        <button class="btn btn-primary" type="button" id="copy-summary">Copy summary</button>
+        <p class="copy-status" id="copy-status" role="status"></p>
+
+        <p class="assumptions">Assumptions used in this demo: adapting a piece for another channel currently takes about 35% of the original piece time; a simple workflow trims core creation by about 25% and sets adaptation at 0.35 hours per extra channel. Your real numbers will differ. Change the sliders and treat the result as a planning sketch.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>This calculator is a portfolio demonstration by Epic Edge AI, LLC. <a href="../../index.html">Back to Portfolio</a></p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
